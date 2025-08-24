@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async Await</title>
+</head>
+<body>
+    <script>
+
+
+    //   important  note about promises promise dont return value only in resolve or reject
+    // async is a fxn which return promise if not promise then its value
+
+//  const b=new Promise((resolve,reject)=>{
+// return 'am promise'      
+//  })
+//  console.log(b);
+//  this is the best example of promise that dont return value.
+
+    //    const a1=new Promise((resolve,reject)=>{
+    //     resolve('haha')
+    //    })
+             
+    //     async function hello() {
+    //       return a1
+            
+    //     }
+    //     const a=hello()
+    //     a.then((res)=>{
+    //      console.log(res);
+         
+    //     })
+        
+        
+    // async await
+    //  await is a keyword which is only used inside async fxn
+        
+    // diff between handling promises wit normal fxn verses handling promises using async await
+
+    // const promy=new Promise((resolve,reject)=>{
+    //     setTimeout(() => {
+    //     resolve('nseem wali loiloi')
+    //     console.log('123');
+        
+    //     }, 4000);
+    // })
+
+    // async function naseem() {
+    //    const result= await promy
+    //    console.log(result);
+    //    console.log('nanny');
+       
+    // } 
+    // naseem()
+
+
+    // the whole programme will be wait until it meets its time
+
+    // handling promises by normal fxn
+    // in this case the whole programme will not wait the remaining will execute while the callbacks will take its time
+
+    // const mypro=new Promise((resolve,reject)=>{
+    //     setTimeout(() => {
+    //     resolve('loi lalo')
+    //     console.log('chrome');
+    //     }, 5000);
+    // })
+    
+    // function shaqorot() {
+    //  mypro.then((res)=>{
+    //  console.log(res);
+    //  })   
+    //  console.log('safari');
+            
+    // }
+
+
+     
+    // shaqorot()
+
+//    how promsee execute behind the scene
+
+// const a=new Promise((resolve,reject)=>{
+//     setTimeout(() => {
+//      resolve('i am done with this first')
+//     }, 10000);
+// })
+
+
+// const b=new Promise((resolve,reject)=>{
+//     setTimeout(() => {
+//      resolve('i am done with this second')
+//     }, 5000);
+// })
+
+
+//   async function hello() {
+//     const c=await a
+//     console.log('am promise 1');
+//     console.log(c);
+    
+//      const d=await b
+//     console.log('am promise 2');
+//     console.log(d);
+//    }
+
+//    hello();
+
+
+// second example
+// const a=new Promise((resolve,reject)=>{
+//     setTimeout(() => {
+//      resolve('i am done with this first')
+//     }, 5000);
+// })
+
+
+// const b=new Promise((resolve,reject)=>{
+//     setTimeout(() => {
+//      resolve('i am done with this second')
+//     }, 5000);
+// })
+
+
+//   async function hello() {
+//     const c=await a
+//     console.log('am promise 1');
+//     console.log(c);
+    
+//      const d=await b
+//     console.log('am promise 2');
+//     console.log(d);
+//    }
+
+//    hello();
+
+
+// const promisey=new Promise((resolve,reject)=>{
+//     console.log('i am 1');
+//    resolve('i am resolve')
+//    console.log('i am 2');
+   
+// })
+
+ async function maria() {
+    console.log('start');
+    
+     const promisey=  new Promise((resolve,reject)=>{
+        console.log('am 1');
+        
+    setTimeout(() => {
+    resolve('i am resolve')
+    console.log('am 2');
+    }, 5000);
+
+   console.log('i am 3');     
+})
+const re=await promisey
+console.log(re);
+console.log('naseem');
+
+
+ }
+ maria()
+//   
+
+    </script>
+</body>
+</html>
